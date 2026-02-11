@@ -24,12 +24,16 @@ Welcome to the UAC Labs documentation. This wiki provides comprehensive informat
 
 The following repositories are maintained in the UAC Labs organization. These repositories are currently private and access is restricted to authorized team members. Note that the UAC Labs corporate website is hosted separately and is not part of this repository structure.
 
-- **uac-pay** - Core repository for the UAC Pay payment infrastructure
-- **uac-gateway** - Institutional Treasury Liquidity Gateway codebase
-- **uac-yield** - Yield-bearing stablecoin infrastructure implementation
-- **uac-core** - Shared libraries and core components used across products
-- **uac-network-mvp-rs** - Proof of Concept Rust implementation of the UAC Network protocol
-- **uac-network-mvp** - Proof of Concept Python implementation of the UAC Network protocol
+- **dcn-csm** `Private` - Core Codebase for the Coordination State Machine (Rust)
+- **uac-core** `Private` - Shared libraries and core components used across products
+- **uac-pay** `Private` - Core repository for the UAC Pay payment infrastructure
+- **uac-gateway** `Private` - Institutional Treasury Liquidity Gateway codebase
+- **uac-yield** `Private` - Yield-bearing stablecoin infrastructure implementation
+- **uac-network-mvp-rs** `Private` - Proof of Concept Rust implementation of the UAC Network protocol
+- **uac-network-mvp** `Private` - Proof of Concept Python implementation of the UAC Network protocol
+- **dcn-block-explorer** `Internal` - Live coordination-aware blockchain explorer built on UAC protocol (Python)
+- **dcn-wallet** `Private` - Live wallet for UAC tokens connected with the DCN backend (JavaScript)
+- **dcn-transaction-visualizer** `Internal` - Interactive demo showcasing the coordination of multi-party transactions through the decentralized coordination nexus (TypeScript)
 
 ## External Resources
 
